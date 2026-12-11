@@ -1,0 +1,7 @@
+streamlit
+pymupdf
+sentence-transformers
+chromadb
+ollama
+requests
+rank-bm25

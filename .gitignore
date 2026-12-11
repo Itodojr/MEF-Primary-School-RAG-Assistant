@@ -1,0 +1,14 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.streamlit/secrets.toml
+
+vector_db/
+.cache/
+documents/
+data/
+processed_documents.json
+
+.DS_Store
+Thumbs.db
